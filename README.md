@@ -11,7 +11,8 @@
 <p align="center">
   <a href="https://seoperception.com/mcp-integration">Docs</a> ·
   <a href="https://seoperception.com">Website</a> ·
-  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=com.seoperception">MCP Registry</a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=com.seoperception">MCP Registry</a> ·
+  <a href="https://glama.ai/mcp/connectors/com.seoperception/mcp">Glama</a>
 </p>
 
 ---
@@ -211,6 +212,7 @@ Authorization:  OAuth 2.1 (discovered via WWW-Authenticate), or Bearer <your MCP
 - Support: https://seoperception.com/contact
 - Server card: https://seoperception.com/.well-known/mcp/server-card.json
 - Official MCP Registry: `com.seoperception/mcp`
+- Glama: https://glama.ai/mcp/connectors/com.seoperception/mcp
 
 ## About this repository
 
